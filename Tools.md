@@ -8,3 +8,6 @@
 > CSS
 > Javascript
 > JSON
+
+*Kommunikation
+> Discord
