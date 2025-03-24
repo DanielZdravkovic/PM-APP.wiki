@@ -1,1 +1,1 @@
-[Risikomanagement](https://github.com/DanielZdravkovic/PM-APP/Risikomanagement.pptx)
+[Risikomanagement](https://github.com/DanielZdravkovic/PM-APP/master/Risikomanagement.pptx)
