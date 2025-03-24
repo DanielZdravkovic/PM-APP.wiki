@@ -1,0 +1,1 @@
+[Risikomanagement](https://github.com/DanielZdravkovic/PM-APP/Risikomanagement.pptx)
