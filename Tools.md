@@ -1,1 +1,10 @@
-Welcome to the PM-APP wiki!
+* Projektmanagement
+> Github
+> Discord
+
+* Entwicklungstools/Sprachen
+> VS Code
+> HTML
+> CSS
+> Javascript
+> JSON
