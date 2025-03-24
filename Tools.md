@@ -4,10 +4,15 @@
 
 * Entwicklungstools/Sprachen
 > VS Code
+> Git
 > HTML
 > CSS
 > Javascript
 > JSON
 
-*Kommunikation
+* Kommunikation
 > Discord
+> Whatsapp
+
+* Prototyp
+> ProtoAi
